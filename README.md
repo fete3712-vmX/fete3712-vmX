@@ -30,8 +30,8 @@ Hello! My name is xTymezz
 ---
 
 # Github Analytics
-![STAWP](https://github-stats-extended.vercel.app/api/top-langs?username=fete3712-vmX&langs_count=4&theme=dark&v=412)
-![WOWIDIDNOTKNOWUCHECKEDTHISLOL](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fete3712-vmX&theme=transparent&v=412)
+![STAWP](https://github-stats-extended.vercel.app/api/top-langs?username=fete3712-vmX&langs_count=4&theme=dark&v=413)
+![WOWIDIDNOTKNOWUCHECKEDTHISLOL](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fete3712-vmX&theme=transparent&v=413)
 <br>
-![STOPLOOKINGHEREDUDE](https://streak-stats.demolab.com/?user=fete3712-vmX&theme=dark&v=412)
+![STOPLOOKINGHEREDUDE](https://streak-stats.demolab.com/?user=fete3712-vmX&theme=dark&v=413)
 <br>
